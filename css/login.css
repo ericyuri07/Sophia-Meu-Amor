@@ -1,0 +1,70 @@
+:root {
+    --cor-de-fundo: #000000;
+    --cor-de-botão: rgb(156, 1, 1);
+    --cor-de-texto: #ffffff;
+}
+
+* {
+    margin: 0;
+    left: 0;
+    top: 0;
+
+}
+
+body {
+    background: var(--cor-de-fundo);
+}
+
+.card-login {
+    display: flex;
+    flex-direction: column;
+    background: var(--cor-de-botão);
+    width: 290px;
+    height: 160px;
+    position: absolute;
+    top: 30%;
+    left: 50%;
+    transform: translateX(-50%);
+    align-items: center;
+    border-radius: 10px;
+    gap: 10px;
+}
+
+label{
+    color: var(--cor-de-texto);
+    margin-top: 20px;
+}
+
+input {
+    width: 210px;
+    border-radius: 10px;
+    border: none;
+    background: var(--cor-de-texto);
+    color: #000000;
+    height: 30px;
+    text-align: center;
+}
+
+.calendario{
+    position: absolute;
+    top: 24%;
+    left: 15%;
+    width:38px ;
+    transform: rotate(348deg);
+}
+.button-login{
+    display: flex;
+    width: 120px;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border-radius: 10px;
+    margin-top: 10px;
+    background: var(--cor-de-botão);
+    color: var(--cor-de-texto);
+    border: 1px solid #ffffff;
+}
+
+.svg{
+    width: 30px;
+}

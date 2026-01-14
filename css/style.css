@@ -1,0 +1,62 @@
+:root {
+    --cor-de-fundo: #000000;
+    --cor-de-botão: rgb(156, 1, 1);
+    --cor-de-texto: #ffffff;
+}
+
+* {
+    margin: 0;
+    left: 0;
+    top: 0;
+
+}
+
+body {
+    background-color: var(--cor-de-fundo);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.buttonInicio {
+    background-color: var(--cor-de-botão);
+    display: flex;
+    justify-content: center;
+    transform: translateX(-50%);
+    padding: 15px 0px;
+    width: 150px;
+    border-radius: 10px;
+    border: none;
+    color: var(--cor-de-texto);
+    animation: pular 1.8s infinite;
+}
+
+@keyframes pular {
+    0% {
+        transform: translateY(0);
+    }
+
+    30% {
+        transform: translateY(-15px);
+    }
+
+    50% {
+        transform: translateY(0);
+    }
+
+    70% {
+        transform: translateY(-7px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+.buttonInicio:hover {
+    box-shadow:
+        0 0 15px rgba(129, 128, 129, 0.8),
+        0 0 30px rgba(97, 96, 98, 0.6),
+        0 0 60px rgba(129, 128, 130, 0.4);
+}

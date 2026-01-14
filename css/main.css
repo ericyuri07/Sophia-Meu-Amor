@@ -1,0 +1,307 @@
+:root {
+    --cor-de-fundo: #000000;
+    --cor-de-botão: rgb(156, 1, 1);
+    --cor-de-texto: #ffffff;
+}
+
+* {
+    margin: 0;
+    left: 0;
+    top: 0;
+
+}
+
+body {
+    background: var(--cor-de-fundo);
+}
+
+/* CSSS DO CARROSSEL DE IMAGEN*/
+.img {
+    /* css da principoal da imagem*/
+    width: 290px;
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%);
+    margin-top: 90px;
+    border-radius: 10px;
+    height: 450px;
+    transition: 2S;
+}
+
+.esconde {
+    /* css para animação da imagem*/
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%);
+    width: 290px;
+    display: flex;
+    margin: auto;
+    margin-top: 90px;
+    border-radius: 10px;
+    height: 450px;
+    transform: translate(-50%) scale(1.1);
+    opacity: 0;
+}
+
+/* CSSS DO CARROSSEL DE BOTTUNS*/
+.card-carrossel {
+    display: flex;
+    width: 5%;
+    margin: auto;
+    margin-top: 15px;
+    gap: 5px;
+    transition: all 0.5s ease;
+}
+
+.carrossel {
+    background: var(--cor-de-botão);
+    padding: 5px;
+    border-radius: 50%;
+    border: none;
+    display: flex;
+    margin: auto;
+    margin-top: 560px;
+    margin-bottom: 40px;
+    transition: 2S;
+
+}
+
+
+
+
+.animacaoButton {
+    padding: 5px;
+    background-color: rgb(218, 14, 14);
+    padding: 6px;
+    border-radius: 50%;
+    border: none;
+    display: flex;
+    margin: auto;
+    margin-top: 560px;
+
+}
+
+.casal {
+    font-family: "Dancing Script", cursive;
+    color: var(--cor-de-botão);
+    font-size: 40px;
+    display: flex;
+    justify-content: center;
+    width: 290px;
+    margin: auto;
+}
+
+.declaracao {
+    width: 590px;
+    text-align: center;
+    margin: auto;
+    margin-top: 40px;
+    font-size: 25px;
+    color: var(--cor-de-texto);
+    font-family: "Dancing Script", cursive;
+    margin-bottom: 90px;
+}
+
+
+.tempo {
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 210px);
+    justify-content: center;
+    width: 190vh;
+    height: 650px;
+}
+
+
+.anos {
+    background-color: var(--cor-de-botão);
+    width: 190px;
+    height: 190px;
+    border-radius: 15px;
+    border: 2px solid var(--cor-de-texto);
+    font-size: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--cor-de-texto);
+    position: relative;
+}
+
+.anos::before {
+    content: "ANOS";
+    position: absolute;
+    width: 100%;
+    text-align: center;
+    top: 1px;
+    font-size: 15px;
+    border-bottom: 1px solid #ffffff;
+    height: 25px;
+    margin-top: 10px;
+    font-family: "Dancing Script", cursive;
+
+}
+
+.dias {
+    background-color: var(--cor-de-botão);
+    width: 190px;
+    height: 190px;
+    border-radius: 15px;
+    border: 2px solid var(--cor-de-texto);
+    font-size: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--cor-de-texto);
+    position: relative;
+}
+
+.dias::before {
+    content: "DIAS";
+    position: absolute;
+    width: 100%;
+    text-align: center;
+    top: 1px;
+    font-size: 15px;
+    border-bottom: 1px solid #ffffff;
+    height: 25px;
+    margin-top: 10px;
+    font-family: "Dancing Script", cursive;
+
+
+}
+
+.horas {
+    background-color: var(--cor-de-botão);
+    width: 190px;
+    height: 190px;
+    border-radius: 15px;
+    border: 2px solid var(--cor-de-texto);
+    font-size: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--cor-de-texto);
+    position: relative;
+}
+
+.horas::before {
+    content: "HORAS";
+    position: absolute;
+    width: 100%;
+    text-align: center;
+    top: 1px;
+    font-size: 15px;
+    border-bottom: 1px solid #ffffff;
+    height: 25px;
+    margin-top: 10px;
+    font-family: "Dancing Script", cursive;
+}
+
+.minutos {
+    background-color: var(--cor-de-botão);
+    width: 190px;
+    height: 190px;
+    border-radius: 15px;
+    border: 2px solid var(--cor-de-texto);
+    font-size: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--cor-de-texto);
+    position: relative;
+}
+
+.minutos::before {
+    content: "MINUTOS";
+    position: absolute;
+    width: 100%;
+    text-align: center;
+    top: 1px;
+    font-size: 15px;
+    border-bottom: 1px solid #ffffff;
+    height: 25px;
+    margin-top: 10px;
+    font-family: "Dancing Script", cursive;
+}
+
+.segundos {
+    background-color: var(--cor-de-botão);
+    width: 190px;
+    height: 190px;
+    border-radius: 15px;
+    border: 2px solid var(--cor-de-texto);
+    font-size: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--cor-de-texto);
+    position: relative;
+}
+
+.segundos::before {
+    content: "SEGUNDOS";
+    position: absolute;
+    width: 100%;
+    text-align: center;
+    top: 1px;
+    font-size: 15px;
+    border-bottom: 1px solid #ffffff;
+    height: 25px;
+    margin-top: 10px;
+    font-family: "Dancing Script", cursive;
+}
+
+.juntos {
+    color: var(--cor-de-botão);
+    margin: auto;
+    width: 190px;
+    margin-bottom: 50px;
+    font-size: 50px;
+    font-family: "Dancing Script", cursive;
+}
+
+@media (max-width: 768px) {
+    
+    .declaracao {
+        width: 85%;
+        margin-bottom: 40px;
+    }
+
+    .tempo {
+        margin: auto;
+        width: 100%;
+        grid-template-columns: repeat(2, 160px);
+        height: 450px;
+        margin-left: 8px;
+    }
+
+    .anos {
+        width: 140px;
+        height: 140px;
+    }
+
+    .dias {
+        width: 140px;
+        height: 140px
+    }
+
+    .horas {
+        width: 140px;
+        height: 140px
+    }
+
+    .minutos {
+        width: 140px;
+        height: 140px
+    }
+
+    .segundos {
+        width: 140px;
+        height: 140px
+    }
+
+    .card-carrossel{
+       margin-left: 43%;
+    }
+
+}
